@@ -1,0 +1,6 @@
+# Artefactos gerados pelas experiências
+/resultados/
+
+# Ficheiros temporários do MATLAB
+*.asv
+*.m~
